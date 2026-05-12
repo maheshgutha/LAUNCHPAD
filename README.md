@@ -120,3 +120,4 @@ Open http://localhost:5173
 - 📡 **Idea Feed** — Public stream of startup ideas
 - 🎤 **Voice Input** — Speak your idea
 - 📊 **Live Dashboard** — Charts, heatmaps, Gantt timeline
+"# AI-agents" 
